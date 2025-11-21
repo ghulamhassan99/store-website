@@ -1,0 +1,540 @@
+
+
+/* ============================
+        RESPONSIVE
+============================ */
+
+/* Tablet (max 992px) */
+@media (max-width: 992px) {
+
+    .navbar ul{
+        gap: 25px;
+        right: 0;
+    }
+
+    .icon a img{
+        width: 20px;
+    }
+}
+
+/* Mobile (max 768px) */
+@media (max-width: 768px) {
+
+    /* Navbar items center ho jayein */
+    .navbar{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .navbar ul{
+        gap: 20px;
+        padding: 0;
+    }
+}
+
+/* Small Mobile (max 480px) */
+@media (max-width: 480px) {
+
+    .navbar ul{
+        gap: 12px;
+    }
+
+    .navbar ul li a{
+        font-size: 16px;
+    }
+
+    .icon a img{
+        width: 18px;
+        padding-inline: 4px;
+    }
+}
+
+/* ==========================================
+                RESPONSIVE
+========================================== */
+
+/* Tablet (max-width: 992px) */
+@media (max-width: 992px){
+    .card_banner{
+        left: 50%;
+        transform: translateX(-50%);
+        top: 18%;
+    }
+    .card{
+        width: 380px;
+    }
+    .title{
+        font-size: 32px;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px){
+    .banner{
+        height: auto;
+    }
+    .banner img{
+        height: 100vh;
+    }
+
+    .card_banner{
+        position: static;
+        margin-top: -60px;
+        display: flex;
+        justify-content: center;
+        max-width: 100%;
+        transform: none;
+    }
+
+    .card{
+        width: 60%;
+        position: absolute;
+        right: 15%;
+        top: 60%;
+        margin: auto;
+    }
+
+    .title{
+        font-size: 28px;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px){
+   .banner{
+        height: auto;
+    }
+    .banner img{
+        height: 400px;
+    }
+
+    .card_banner{
+        position: static;
+        margin-top: -60px;
+        display: flex;
+        justify-content: center;
+        max-width: 100%;
+        transform: none;
+    }
+
+    .card{
+        width: 60%;
+        position: absolute;
+        right: 10%;
+        top: 20%;
+        margin: auto;
+    }
+
+    .title{
+        font-size: 28px;
+    }
+
+
+  
+}
+
+
+/* ==========================
+       RESPONSIVE HERO 2
+========================== */
+
+/* Tablet (max-width: 992px) */
+@media (max-width: 992px){
+    .hero_title{
+        width: 60%;
+    }
+
+    .hero_2item{
+        flex-wrap: wrap;
+        margin-left: 0;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .card_hero img{
+        width: 90%;
+    }
+
+    .card_hero p{
+        margin-inline: 0;
+        text-align: center;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px){
+    .hero_title{
+        width: 80%;
+    }
+
+    .hero_2item{
+        flex-direction: row;
+        margin-top: 30px;
+    }
+
+    .card_hero{
+        max-width: 40%;
+        margin: auto;
+        margin-bottom: 20px;
+        margin-inline: 2%;
+    }
+
+    .card_hero img{
+        width: 100%;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px){
+    .hero_title h2{
+        font-size: 22px;
+    }
+
+    .hero_title p{
+        font-size: 14px;
+    }
+
+    .card_hero p{
+        font-size: 13px;
+    }
+
+      .hero_title{
+        width: 80%;
+    }
+
+    .hero_2item{
+        flex-direction: row;
+        margin-top: 30px;
+    }
+
+    .card_hero{
+        max-width: 100%;
+        margin: auto;
+        margin-bottom: 20px;
+        margin-inline: 2%;
+    }
+
+}/* Default desktop grid */
+/* Desktop: 4 columns */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    width: 90%;
+    margin: auto;
+}
+
+/* Tablet: 3 columns */
+@media (max-width: 992px){
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        width: 95%;
+    }
+}
+
+/* Mobile: 2 columns */
+@media (max-width: 768px){
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        width: 95%;
+    }
+
+    .btn1{
+        width: 80%;
+        margin:  auto;
+        margin-inline: 60%;
+        text-align: center; 
+    }
+}
+
+/* Small Mobile: 1 column → vertical stack */
+@media (max-width: 480px){
+    .product-grid {
+        grid-template-columns: 1fr; /* Single column */
+        gap: 10px;
+        width: 95%;
+        margin: auto;
+    }
+
+    .product-card{
+        width: 100%; /* Full width of grid column */
+    }
+
+    .btn1{
+        width: 90%;
+        margin: 20px auto;
+        text-align: center;
+    }
+}
+
+
+/* ==========================
+      ROOMS SECTION RESPONSIVE
+========================== */
+
+/* Tablet (max-width: 992px) */
+@media (max-width: 992px) {
+    .rooms-section {
+        flex-direction: column;
+        align-items: center;
+        padding: 3%;
+    }
+
+    .text-box {
+        width: 80%;
+        margin-inline: 0;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .text-box h1 {
+        font-size: 32px;
+    }
+
+    .text-box p {
+        font-size: 16px;
+    }
+
+    .mySwiper {
+        width: 90%;
+    }
+
+    .slide-card img {
+        height: 300px;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+    .rooms-section {
+        padding: 2%;
+    }
+
+    .text-box h1 {
+        font-size: 28px;
+    }
+
+    .text-box p {
+        font-size: 14px;
+    }
+
+    .mySwiper {
+        width: 100%;
+    }
+
+    .slide-card img {
+        height: 250px;
+    }
+
+    .caption {
+        bottom: 10px;
+        left: 10px;
+        padding: 10px;
+    }
+
+    .caption h3 {
+        font-size: 18px;
+    }
+
+    .view-btn {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+    .rooms-section {
+        padding: 2%;
+    }
+
+    .text-box h1 {
+        font-size: 22px;
+    }
+
+    .text-box p {
+        font-size: 13px;
+    }
+
+    .mySwiper {
+        width: 100%;
+    }
+
+    .slide-card img {
+        height: 200px;
+    }
+
+    .caption h3 {
+        font-size: 16px;
+    }
+
+    .view-btn {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+}
+
+
+
+/* ================================
+      RESPONSIVE
+================================= */
+
+/* Tablet (max-width: 992px) */
+@media (max-width: 992px){
+    .grid_main {
+        grid-template-columns: repeat(7, 1fr);
+        grid-template-rows: repeat(12, 50px);
+        /* height: auto; */
+        gap: 10px;
+    }
+
+    .item img {
+        height: 100%;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px){
+    .grid_main {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(20, 50px);
+        height: 700px;
+        gap: 8px;
+    }
+
+    .item img {
+        height: 100%;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px){
+    .grid_main {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        height: auto;
+        gap: 6px;
+    }
+
+    .item img {
+        height: 100%;
+    }
+
+    .grid_title {
+        width: 90%;
+    }
+
+    .grid_title h3 {
+        font-size: 1.4rem;
+    }
+
+    .grid_title > p {
+        top: 10px;
+        font-size: 0.9rem;
+    }
+}
+
+/* ==========================
+      FOOTER RESPONSIVE
+========================== */
+
+/* Tablet (max-width: 992px) */
+@media (max-width: 992px){
+    .footer-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 30px;
+        gap: 30px;
+    }
+
+    .footer-section {
+        flex-basis: 45%; /* Two sections per row */
+        max-width: 45%;
+        padding: 10px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .newsletter-form input[type="email"] {
+        width: 100%;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px){
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 20px;
+    }
+
+    .footer-section {
+        flex-basis: 100%;
+        max-width: 100%;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .funiro-address {
+        margin-top: 10px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .newsletter-form input[type="email"] {
+        width: 90%;
+    }
+
+    .newsletter-form button {
+        width: auto;
+    }
+
+    .footer-links li {
+        margin-bottom: 20px;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px){
+    .funiro-logo {
+        font-size: 20px;
+    }
+
+    .funiro-address {
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .footer-links li a {
+        font-size: 14px;
+    }
+
+    .newsletter-form input[type="email"] {
+        font-size: 13px;
+    }
+
+    .newsletter-form button {
+        font-size: 13px;
+    }
+
+    .footer-copyright p {
+        font-size: 14px;
+    }
+}
+
