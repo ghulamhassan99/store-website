@@ -1,10 +1,22 @@
 /* reset css */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 *{
   margin: 0;
   padding: 0;
   text-decoration: none;
   list-style: none;  
+    font-family: "Roboto", sans-serif;
 }
+:root {
+    --text-color: #000000;
+    --light-text-color: #9F9F9F; /* For address and section titles */
+    --link-hover-color: #B88E2F; /* Example hover color */
+    --footer-bg: #FCF8F3; /* A very light off-white/cream background */
+    --logo-font-weight: 700;
+    --regular-font-weight: 500;
+}
+
+
 
 
 .flex{
@@ -364,14 +376,7 @@ h3 {
 /* footer start  */
 
 /* Basic Reset and Variables for Consistency */
-:root {
-    --text-color: #000000;
-    --light-text-color: #9F9F9F; /* For address and section titles */
-    --link-hover-color: #B88E2F; /* Example hover color */
-    --footer-bg: #FCF8F3; /* A very light off-white/cream background */
-    --logo-font-weight: 700;
-    --regular-font-weight: 500;
-}
+
 
 body {
     font-family: Arial, sans-serif; /* Use your website's actual font */
